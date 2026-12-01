@@ -1,0 +1,74 @@
+.login-painel {
+    padding-inline: 166px;
+    padding-block: 160px;
+}
+
+.login-header {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.login-header h1 {
+    font-size: 2rem;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+.login-painel form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin-bottom: 22px;
+}
+
+.login-painel input, button {
+    border-radius: 8px;
+    border: 1px solid var(--color-gray);
+}
+
+.login-painel label {
+    font-size: 1rem;
+}
+
+.login-painel input {
+    line-height: 46px;
+    padding-block: 3px;
+    padding-left: 1rem;
+}
+
+.login-painel p {
+    margin-bottom: 22px;
+    font-size: 12px;
+    color: gray;
+}
+
+.login-painel button {
+    margin-top: 24px;
+    width: 448px;
+    height: 56px;
+    font-size: 1rem;
+
+    background-color: #267B4A;
+    color: var(--color-white);
+    
+    cursor: pointer;
+    transition: transform 150ms;
+}
+
+.login-painel button:hover { 
+    transform: scale(1.02); 
+}
+
+.login-painel > p {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+}
+
+.login-painel > p > a {
+    color: #267B4A;
+}

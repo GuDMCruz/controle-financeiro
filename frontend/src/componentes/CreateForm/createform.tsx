@@ -80,7 +80,7 @@ export default function CreateForm() {
                     Criar minha conta
                 </button>
             </form>
-            <p>Já tem conta? <a href="">Entrar</a></p>
+            <p>Já tem conta? <a href="/login">Entrar</a></p>
         </section>
 
     )
