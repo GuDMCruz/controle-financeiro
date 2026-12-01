@@ -6,6 +6,7 @@ import { login } from "@/src/services/auth.services";
 import { useRouter } from "next/navigation";
 import React, { useReducer, useState } from "react";
 import { toast } from "sonner"
+import "./LoginForm.css"
 
 export default function LoginForm() {
 
@@ -45,29 +46,36 @@ export default function LoginForm() {
 
     return (
 
-        <form onSubmit={handleSubmit}>
-            <label>Email</label>
-            <input 
-                type="email" 
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="seuemail@email.com"
-                aria-label="Email"
-            />
+        <section className="login-painel">
+            <div className="login-header">
+                <h1>Entrar</h1>
+                <p>Acesse sua conta para ver seus lançamentos</p>
+            </div>
 
-            <label>Senha</label>
-            <input 
-                type="password" 
-                value={senha}
-                onChange={(e) => setSenha(e.target.value)}
-                placeholder="Crie uma senha"
-                aria-label="Crie uma senha"
-            />
+            <form onSubmit={handleSubmit}>
+                <label>Email</label>
+                <input
+                    type="email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    placeholder="seuemail@email.com"
+                    aria-label="Email"
+                />
+                <label>Senha</label>
+                <input
+                    type="password"
+                    value={senha}
+                    onChange={(e) => setSenha(e.target.value)}
+                    placeholder="Crie uma senha"
+                    aria-label="Crie uma senha"
+                />
+                <button>
+                    Entrar
+                </button>
+            </form>
+            <p>Não tem Conta?<a href="/create">Criar Conta</a></p>
 
-            <button>
-                Entrar
-            </button>
-        </form>
+        </section>
 
     )
 }
