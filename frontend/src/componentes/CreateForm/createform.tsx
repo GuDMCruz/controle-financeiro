@@ -2,7 +2,7 @@
 
 import { createSchema } from "@/src/schemas/create.schema";
 import { create } from "@/src/services/auth.services";
-import { useRouter } from "next/router";
+import { useRouter } from "next/navigation";
 import React, { useReducer, useState } from "react";
 import { toast } from "sonner"
 import "./createform.css"
@@ -12,10 +12,10 @@ export default function CreateForm() {
     const [email, setEmail] = useState("");
     const [senha, setSenha] = useState("");
     const [confSenha, setConfSenha] = useState("");
+    const router = useRouter();
 
     const handleSubmit = async (e: React.SyntheticEvent) => {
 
-        const router = useRouter();
         e.preventDefault();
 
         //Validar os campos (ZOD)

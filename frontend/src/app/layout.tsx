@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google"
+import { Toaster } from "sonner"
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -15,7 +16,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="pt-BR"
       className={inter.variable}
     >
-      <body>{children}</body>
+      <body>
+        {children}      
+        <Toaster position="top-right" richColors/>
+      </body>
     </html>
   );
 }
