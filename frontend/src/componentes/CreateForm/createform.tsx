@@ -9,6 +9,7 @@ import "./createform.css"
 
 export default function CreateForm() {
 
+    const [username, setUsername] = useState("");
     const [email, setEmail] = useState("");
     const [senha, setSenha] = useState("");
     const [confSenha, setConfSenha] = useState("");
@@ -20,6 +21,7 @@ export default function CreateForm() {
 
         //Validar os campos (ZOD)
         const result = createSchema.safeParse({
+            username,
             email, 
             senha, 
             confSenha
@@ -51,6 +53,15 @@ export default function CreateForm() {
                     <p>Seu futuro financeiro começa por aqui</p>
             </div>
             <form onSubmit={handleSubmit}>
+                <label>Nome do Usuário</label>
+                <input 
+                    type="text" 
+                    value={username}
+                    onChange={(e) => setUsername(e.target.value)}
+                    placeholder="Digite seu nome de usuário"
+                    aria-label="Nome de Usuário"
+                />
+
                 <label>Email</label>
                 <input
                     type="email"

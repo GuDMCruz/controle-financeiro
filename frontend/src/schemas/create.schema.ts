@@ -1,6 +1,7 @@
 import {z} from "zod"
 
 export const createSchema = z.object({
+    username: z.string().trim().min(1, "Campo de usuário vazio"),
     email: z.email("Email invalido"),
     senha: z.string().min(4, "Senhas deve ter pelo menos 4 caracteres"),
     confSenha: z.string()
@@ -9,4 +10,4 @@ export const createSchema = z.object({
     path: [
         "confSenha"
     ],
-});
+})

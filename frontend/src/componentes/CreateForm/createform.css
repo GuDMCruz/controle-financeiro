@@ -1,7 +1,7 @@
 .create-painel {
 
     padding-inline: 166px;
-    padding-block: 120px;
+    padding-block: 70px;
 
 }
 
@@ -23,7 +23,7 @@
 .create-painel form {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 6px;
 
     margin-bottom: 22px;
 }
