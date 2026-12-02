@@ -1,0 +1,42 @@
+.main-painel {
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+
+    padding-inline: 64px;
+    padding-block: 66px;
+    width: 50%;
+
+    background-color: var(--color-green);
+    color: var(--color-white);
+
+}
+
+.main-painel > header {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 46px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    width: 500px;
+    height: 300px;
+}
+
+.main-content > h1 {
+    line-height: 58px;
+    font-size: 44px;
+    font-weight: 600;
+    width: 100%;
+}
+
+.main-content > p {
+    line-height: 25px;
+    font-size: 18px;
+    font-weight: 200;
+    width: 500px;
+}

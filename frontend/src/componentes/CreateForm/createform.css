@@ -1,0 +1,77 @@
+.create-painel {
+
+    padding-inline: 166px;
+    padding-block: 120px;
+
+}
+
+.create-header {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.create-header h1 {
+    display: block;
+    font-size: 2rem;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+.create-painel form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    margin-bottom: 22px;
+}
+
+.create-painel input, button {
+    border-radius: 8px;
+    border: 1px solid var(--color-gray);
+}
+
+.create-painel label {
+    font-size: 1rem;
+}
+
+.create-painel input {
+    line-height: 46px;
+    padding-block: 3px;
+    padding-left: 1rem;
+    font-size: 14px;
+}
+
+.create-painel p {
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: gray;
+}
+
+.create-painel button {
+    margin-top: 12px;
+    width: 448px;
+    height: 56px;
+    font-size: 1rem;
+
+    background-color: #267B4A;
+    color: var(--color-white);
+    
+    cursor: pointer;
+    transition: transform 150ms;
+}
+
+.create-painel button:hover { 
+    transform: scale(1.02); 
+}
+
+.create-painel > p {
+    text-align: center;
+}
+
+.create-painel > p > a {
+    color: #267B4A;
+    text-decoration: underline;
+}
