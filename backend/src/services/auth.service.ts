@@ -3,7 +3,7 @@ import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
 
 export class AuthService {
-  async create(email: string, senha: string, usuario: string) {
+  async create(email: string, senha: string, username: string) {
     const isUserCreated = await prisma.user.findUnique({
       where: { email },
     });
@@ -15,7 +15,7 @@ export class AuthService {
     const senhaHashed = await bcrypt.hash(senha, 10);
 
     const dados = {
-      usuario,
+      usuario: username,
       email,
       senha: senhaHashed,
     };
@@ -26,6 +26,7 @@ export class AuthService {
 
     return {
       id: user.id,
+      username: user.usuario,
       email: user.email,
     };
   }
