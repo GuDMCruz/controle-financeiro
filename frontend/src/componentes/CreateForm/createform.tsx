@@ -35,7 +35,7 @@ export default function CreateForm() {
 
         //Mandar para o servidor do megabrain
         try {
-            await create({email, senha});
+            await create({username, email, senha});
             toast.success("Usuário(a) criado(a) com sucesso!");
             router.push("/");
 
