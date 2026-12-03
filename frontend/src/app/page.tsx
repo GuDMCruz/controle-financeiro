@@ -1,5 +1,9 @@
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation"
+import { connection } from "next/server";
+import PaginaPrincipal from "@/src/componentes/PaginaPrincipal/PaginaPrincipal";
+
+export const instant = false;
 
 export default async function Home () {
 
@@ -11,5 +15,8 @@ export default async function Home () {
         redirect("/login");
     }
 
-    
+    await connection();
+    const hoje = new Date();
+
+    return <PaginaPrincipal anoInicial={hoje.getFullYear()} mesInicial={hoje.getMonth()} />;
 }

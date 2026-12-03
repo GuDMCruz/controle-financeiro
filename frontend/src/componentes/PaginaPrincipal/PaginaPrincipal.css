@@ -1,0 +1,169 @@
+.principal-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: #F2F5F3;
+}
+
+.principal-pagina {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    flex: 1;
+    min-width: 0;
+    padding: 32px 40px;
+    box-sizing: border-box;
+}
+
+.principal-conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.principal-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.principal-cabecalho h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.principal-seletor-mes {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 4px;
+    border-radius: 12px;
+    border: 1px solid var(--color-gray);
+    background-color: #FFFFFF;
+}
+
+.principal-seletor-mes button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    background-color: transparent;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.principal-seletor-mes button:hover {
+    background-color: #F2F5F3;
+}
+
+.principal-seletor-mes span {
+    min-width: 150px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.principal-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.principal-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    padding: 20px;
+    border-radius: 16px;
+    background-color: #FFFFFF;
+}
+
+.principal-card span {
+    font-size: 14px;
+    color: #4B5B51;
+}
+
+.principal-card strong {
+    font-size: 24px;
+}
+
+.principal-card-saldo {
+    background-color: var(--color-green);
+}
+
+.principal-card-saldo span,
+.principal-card-saldo strong {
+    color: #FFFFFF;
+}
+
+.principal-valor-receita {
+    color: #267B4A;
+}
+
+.principal-valor-despesa {
+    color: #B42318;
+}
+
+.principal-barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.principal-abas {
+    display: flex;
+    gap: 4px;
+
+    padding: 4px;
+    border-radius: 12px;
+    background-color: #E2E9E4;
+}
+
+.principal-aba {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: transparent;
+    color: #4B5B51;
+    cursor: pointer;
+}
+
+.principal-aba.principal-aba-ativa {
+    background-color: #FFFFFF;
+    color: #17221B;
+    font-weight: 600;
+}
+
+.principal-painel {
+    flex: 999 1 480px;
+    min-width: 0;
+    padding: 20px 24px;
+    box-sizing: border-box;
+    border-radius: 16px;
+    background-color: #FFFFFF;
+    overflow-x: auto;
+}
+
+.principal-adicionar {
+    height: 44px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 10px;
+
+    background-color: #267B4A;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.principal-adicionar:hover {
+    background-color: var(--color-green);
+}
