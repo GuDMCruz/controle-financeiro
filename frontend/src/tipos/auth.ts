@@ -1,4 +1,5 @@
 export interface LoginDTO {
+    username: string,
     email: string,
     senha: string
 }

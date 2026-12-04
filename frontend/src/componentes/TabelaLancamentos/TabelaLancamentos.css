@@ -1,0 +1,51 @@
+.tabela-lancamentos {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tabela-lancamentos th {
+    padding: 10px 8px;
+    text-align: left;
+    font-size: 12px;
+    color: #4B5B51;
+}
+
+.tabela-lancamentos td {
+    padding: 8px;
+    border-top: 1px solid #EEF2EF;
+}
+
+.tabela-lancamentos .tabela-coluna-valor {
+    text-align: right;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.tabela-lancamentos .tabela-coluna-acoes {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.tabela-botao {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 8px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.tabela-botao svg {
+    margin: auto;
+}
+
+.tabela-botao:hover {
+    background-color: #F2F5F3;
+}
+
+.tabela-vazio {
+    padding: 24px 0;
+    text-align: center;
+    color: #4B5B51;
+}

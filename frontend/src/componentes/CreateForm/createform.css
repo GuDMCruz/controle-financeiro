@@ -41,6 +41,7 @@
     line-height: 46px;
     padding-block: 3px;
     padding-left: 1rem;
+    font-size: 14px;
 }
 
 .create-painel p {
@@ -72,4 +73,5 @@
 
 .create-painel > p > a {
     color: #267B4A;
+    text-decoration: underline;
 }
