@@ -1,4 +1,4 @@
-import { LoginDTO, LoginResponse } from "../tipos/auth";
+import { LoginDTO, Login, LoginResponse } from "../tipos/auth";
 
 const API_URL = 
     process.env.NEXT_PUBLIC_API_URL;
@@ -18,7 +18,7 @@ export async function create(dados: LoginDTO): Promise<void> {
     }
 }
 
-export async function login(dados: LoginDTO): Promise<LoginResponse> {
+export async function login(dados: Login): Promise<LoginResponse> {
 
     const response = await fetch(`${API_URL}/auth/login`, {
         method: "POST",
