@@ -6,7 +6,7 @@ export default function AuthShell () {
 
     return (
         <section className="main-painel">
-            <header>Nome do aplicativo</header>
+            <header>MyFinance</header>
             <div className="main-content">
                 <h1>
                     Mais controle hoje.
