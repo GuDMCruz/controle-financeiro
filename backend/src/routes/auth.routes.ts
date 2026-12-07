@@ -9,5 +9,6 @@ const router = Router();
 router.post("/login", authController.login);
 router.post("/logout", authController.logout);
 router.post("/create", authController.create);
+router.get("/me", authMiddleware, authController.me);
 
 export {router as authRoutes};

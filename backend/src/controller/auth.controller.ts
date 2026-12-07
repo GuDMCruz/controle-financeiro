@@ -1,5 +1,6 @@
 import { Request, Response } from "express";
 import { AuthService } from "../services/auth.service";
+import { error } from "node:console";
 
 const authService = new AuthService();
 
@@ -45,5 +46,17 @@ export class AuthController {
     res.json({
         success: true,
     });
+  }
+
+  async me(req: Request, res: Response) {
+    try{
+        const user = await authService.me(res.locals.user.id);  
+        res.json(user);
+    }
+    catch (erro) {
+      res.status(404).json({
+        message: erro instanceof Error ? erro.message: "Erro",
+      });
+    }
   }
 }
