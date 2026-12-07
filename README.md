@@ -32,7 +32,7 @@ O principal objetivo é oferecer uma ferramenta simples, intuitiva e eficiente p
 | SQLite | Armazenamento de dados |
 | Zod | Validação de dados |
 
-## 📷 Screenshots
+## Screenshots
 
 ### Página de cadastro
 
@@ -57,6 +57,83 @@ O principal objetivo é oferecer uma ferramenta simples, intuitiva e eficiente p
 Está prevista a integração com a [AwesomeAPI](https://docs.awesomeapi.com.br/), uma API que disponibiliza informações sobre cotações de moedas.
 
 Com essa integração, o sistema poderá apresentar as cotações do **dólar (USD)** e do **euro (EUR) em tempo real**, permitindo que os usuários acompanhem a variação dessas moedas diretamente na plataforma.
+
+
+## Execução do projeto
+
+### Pré-requisitos
+
+Antes de começar, certifique-se de ter instalado:
+
+- [Node.js](https://nodejs.org/)
+- [Git](https://git-scm.com/)
+
+### 1. Clone o repositório
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+Entre na pasta do projeto:
+
+```bash
+cd NOME_DO_PROJETO
+```
+
+### 2. Instale as dependências
+
+Instale as dependências do backend e do frontend, caso estejam em pastas separadas:
+
+```bash
+cd backend
+npm install
+```
+
+```bash
+cd ../frontend
+npm install
+```
+
+### 3. Configure as variáveis de ambiente
+
+Crie um arquivo `.env` na pasta do backend e configure as variáveis necessárias.
+
+Exemplo:
+
+```env
+DATABASE_URL="file:./dev.db"
+```
+
+### 4. Configure o banco de dados
+
+Execute os comandos do Prisma:
+
+```bash
+npx prisma generate
+npx prisma migrate dev
+```
+
+### 5. Execute o projeto
+
+Inicie o backend:
+
+```bash
+cd backend
+npm run dev
+```
+
+Em outro terminal, inicie o frontend:
+
+```bash
+cd frontend
+npm run dev
+```
+
+Após iniciar os servidores, acesse a aplicação pelo endereço:
+
+```text
+http://localhost:3000
+```
 
 ## Integrantes
 
