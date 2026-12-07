@@ -60,4 +60,23 @@ export class AuthService {
         token
     }
   }
+
+  async me(id: number) {
+    const user = await prisma.user.findUnique({
+      where: {
+        id: id
+      },
+      select:{
+        id: true,
+        usuario: true,
+        email: true
+      }
+    });
+
+    if(!user){
+      throw new Error("Usuário não encontrado");
+    }
+
+    return { id:user.id, username: user.usuario, email: user.email};
+  }
 }

@@ -1,4 +1,4 @@
-import { LoginDTO, Login, LoginResponse } from "../tipos/auth";
+import { LoginDTO, Login, LoginResponse, Usuario } from "../tipos/auth";
 
 const API_URL = 
     process.env.NEXT_PUBLIC_API_URL;
@@ -46,4 +46,16 @@ export async function logout(): Promise<void> {
     if(!response.ok){
         throw new Error ("Erro ao fazer logout");  
     }
+}
+
+export async function buscarUsuarioLogado(): Promise<Usuario> {
+  const response = await fetch(`${API_URL}/auth/me`, {
+    credentials: "include",
+  });
+
+  if (!response.ok) {
+    throw new Error("Erro ao buscar usuário");
+  }
+
+  return response.json();
 }

@@ -4,12 +4,15 @@ import { useEffect, useState } from "react";
 import { toast } from "sonner"
 import { Lancamento, LancamentoDTO, TipoLancamento } from "@/src/tipos/lancamento";
 import { formatarValor } from "@/src/utils/formatacao";
+import { Usuario } from "@/src/tipos/auth";
 import { atualizarLancamento, criarLancamento, excluirLancamento, listarLancamentos } from "@/src/services/lancamento.services";
 import Sidebar from "@/src/componentes/Sidebar/Sidebar";
 import TabelaLancamentos from "@/src/componentes/TabelaLancamentos/TabelaLancamentos";
 import GraficoCategorias from "@/src/componentes/GraficoCategorias/GraficoCategorias";
 import ModalLancamento from "@/src/componentes/ModalLancamento/ModalLancamento";
 import "./PaginaPrincipal.css";
+import { userAgent } from "next/server";
+import { buscarUsuarioLogado } from "@/src/services/auth.services";
 
 interface PaginaPrincipalProps {
     anoInicial: number;
@@ -46,6 +49,14 @@ export default function PaginaPrincipal({ anoInicial, mesInicial }: PaginaPrinci
             cancelado = true;
         };
     }, [anoMes, versaoDados]);
+
+    const [usuario, setUsuario] = useState<Usuario | null>(null);
+
+    useEffect(() => {
+        buscarUsuarioLogado()
+            .then(setUsuario)
+            .catch(() => toast.error("Erro ao carregar o usuário"));
+    }, []);
 
     const recarregarLancamentos = () => {
         setVersaoDados(versaoDados + 1);
@@ -130,7 +141,12 @@ export default function PaginaPrincipal({ anoInicial, mesInicial }: PaginaPrinci
 
             <div className="principal-pagina">
                 <header className="principal-cabecalho">
-                    <h1>Lançamentos</h1>
+                    <div className="principal-saudacao">
+                        {usuario && (
+                            <p>Olá, {usuario.username}!</p>
+                        )}
+                        <h1>Lançamentos</h1>
+                    </div>
                     <div className="principal-seletor-mes">
                         <button type="button" onClick={mesAnterior} aria-label="Mês anterior">‹</button>
                         <span>{nomeMesFormatado}</span>
