@@ -132,14 +132,14 @@ npm run dev
 Após iniciar os servidores, acesse a aplicação pelo endereço:
 
 ```text
-http://localhost:3000
+http://localhost:3001
 ```
 
 ## Integrantes
 
 | Integrante | GitHub |
 |---|---|
-| João Pedro Garcia Torezan | [@JoaoPedroGarciaToreza](https://github.com/JoaoPedroGarciaTorezan) |
+| João Pedro Garcia Torezan | [@JoaoPedroGarciaTorezan](https://github.com/JoaoPedroGarciaTorezan) |
 | Gustavo Dominguito Miranda Cruz | [@GuDMCruz](https://github.com/GuDMCruz) |
 | Lucas de Oliveira Paulino | [@Lucas-Paulino0](https://github.com/Lucas-Paulino0) |
 
